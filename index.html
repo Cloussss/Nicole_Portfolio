@@ -1,135 +1,545 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Jessie Gil Christian Silva | Portfolio</title>
-
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal Information Portfolio — Bio, skills, experience, projects, and contact details." />
+  <title>Aliyah Nicole Encinada — Personal Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
 
-<header class="site-header">
-    <div class="brand">Jessie Gil Christian Silva</div>
-    <button class="menu-toggle" aria-label="Open menu">
-        <span></span>
-        <span></span>
-        <span></span>
-    </button>
-</header>
+  <!-- Header & Navigation -->
+  <header class="site-header" id="top">
+    <div class="container nav-container">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand-mark">AE</span>
+        <span class="brand-name">Aliyah Nicole Encinada</span>
+      </a>
 
-<nav class="side-menu">
-    <button class="close-btn">←</button>
-    <a href="#about">About</a>
-    <a href="#skills">Skills</a>
-    <a href="#projects">Projects</a>
-    <a href="#contact">Contact</a>
-</nav>
+      <nav class="site-nav" id="site-nav" aria-label="Primary navigation">
+        <ul class="nav-list">
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#skills" class="nav-link">Skills</a></li>
+          <li><a href="#experience" class="nav-link">Experience</a></li>
+          <li><a href="#projects" class="nav-link">Projects</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
 
-<main class="container">
+      <div class="nav-actions">
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle dark mode"
+          title="Toggle theme"
+        >
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
 
-    <!-- HERO -->
-    <section class="hero">
-        <img src="me.jpg" alt="Christian Silva" class="profile-pic">
-        <h1>Jessie Gil Christian Silva</h1>
-        <p class="role">IT Student | Aspiring Web Developer</p>
-        <p class="motto">“Driven by curiosity and technology.”</p>
-    </section>
-
-    <!-- ABOUT -->
-    <section id="about">
-        <h2>About Me</h2>
-        <p>
-          Hello! I am Jessie Gil Christian Silva, an IT student currently studying at Northern Mindanao Colleges, Inc.
-          I am passionate about web development and technology, constantly learning new skills in HTML, CSS, JavaScript, and Python. 
-          I enjoy building practical, functional projects and sharing knowledge with others. My goal is to become a skilled developer and contribute to real-world applications.
-        </p>
-    </section>
-
-    <!-- SKILLS -->
-    <section id="skills">
-        <h2>Skills</h2>
-        <div class="skills-grid">
-            <span>HTML5</span>
-            <span>CSS3</span>
-            <span>JavaScript</span>
-            <span>Responsive Design</span>
-            <span>Git & GitHub</span>
-            <span>Basic Python</span>
-        </div>
-    </section>
-
-    <!-- PROJECTS -->
-    <section id="projects">
-        <h2>Projects</h2>
-
-        <div class="project-card">
-            <h3>Personal Portfolio</h3>
-            <p>A responsive personal website built using HTML, CSS, and JavaScript.</p>
-        </div>
-
-        <div class="project-card">
-            <h3>Simple Login System</h3>
-            <p>Basic login system with form validation using Python.</p>
-        </div>
-        
-        <div class="project-card">
-            <h3>Solid Waste Separator Machine</h3>
-            <p>A machine designed to separate solid waste into recyclable and non-recyclable categories.</p>
-        </div>
-    </section>
-    
-    <section id="achievements">
-      <h2>Achievements</h2>
-      <ul class="achievement-list">
-          <li>Winner - School Hackathon 2024</li>
-          <li>2nd in Science and Math in Research Robotics</li>
-          <li>Best Website Design - College Competition</li>
-      </ul>
-    </section>
-
-    <section id="education">
-      <h2>Education</h2>
-      <p><strong>Bachelor of Science in Information Technology</strong></p>
-      <p>Northern Mindanao Colleges, Inc. | 2025 - Present</p>
-      <p>Relevant coursework: Web Development, Database Management, Programming Fundamentals</p>
-    </section>
-
-    <section id="certificates">
-      <h2>Certificates</h2>
-      <ul class="certificate-list">
-          <li>HTML & CSS Fundamentals - freeCodeCamp</li>
-          <li>JavaScript Basics - Codecademy</li>
-          <li>Responsive Web Design - Coursera</li>
-          <li>NCII - TESDA</li>
-      </ul>
-    </section>
-    
-    <!-- CONTACT -->
-    <section id="contact">
-    <h2>Contact</h2>
-    <div class="contact-icons">
-        <a href="mailto:christiansilva200610@gmail.com" aria-label="Email">
-            <i class="fas fa-envelope"></i>
-        </a>
-
-        <a href="https://github.com/Cloussss" target="_blank" aria-label="GitHub">
-            <i class="fab fa-github"></i>
-        </a>
-
-        <a href="https://facebook.com/Xxen0" target="_blank" aria-label="Facebook">
-            <i class="fab fa-facebook"></i>
-        </a>
+        <button
+          type="button"
+          class="icon-btn menu-toggle"
+          id="menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="site-nav"
+        >
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
     </div>
-</section>
+  </header>
 
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-content reveal">
+          <div class="availability-badge">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Open to internships and school projects</span>
+          </div>
 
-</main>
+          <h1 id="hero-title" class="hero-title">
+            Hi, I'm <span class="accent-text">Aliyah Encinada</span>.<br />
+            <span class="role-prefix">I build </span>
+            <span class="typed-role" id="typed-role">simple web pages</span>
+          </h1>
 
+          <p class="hero-description">
+            First-year BSIT student at Caraga State Campus - Cabadbaran Campus. I am learning
+            to build websites and apps, one step at a time. Based in Cabadbaran City, Philippines.
+          </p>
+
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">View My Work</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <button type="button" class="btn btn-ghost" id="print-resume-btn">
+              Print / Save PDF
+            </button>
+          </div>
+
+          <div class="hero-socials" aria-label="Social links">
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer" class="social-pill">GitHub</a>
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" class="social-pill">LinkedIn</a>
+            <a href="mailto:encinadaaliyahnicole@gmail.com" class="social-pill">Email</a>
+          </div>
+        </div>
+
+        <aside class="profile-card reveal" aria-label="Personal summary card">
+          <div class="profile-header">
+            <div class="avatar">
+              <img class="avatar-photo" src="assets/aliyah.png" alt="Photo of Aliyah Nicole Encinada" width="120" height="120" />
+            </div>
+            <div>
+              <h2 class="profile-name">Aliyah Nicole Encinada</h2>
+              <p class="profile-title">First-Year BSIT Student</p>
+            </div>
+          </div>
+
+          <dl class="quick-facts">
+            <div class="fact-row">
+              <dt>Location</dt>
+              <dd>Brgy. La Union, Cabadbaran City</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Experience</dt>
+              <dd>Beginner (first year)</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Education</dt>
+              <dd>B.S. Information Technology, 1st Year</dd>
+            </div>
+            <div class="fact-row">
+              <dt>Languages</dt>
+              <dd>English, Tagalog &amp; Cebuano</dd>
+            </div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+
+    <!-- About / Personal Information Section -->
+    <section id="about" class="section section-alt" aria-labelledby="about-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Personal Profile</p>
+          <h2 id="about-heading" class="section-title">About Me</h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio card reveal">
+            <h3>Background &amp; Approach</h3>
+            <p>
+              I'm a first-year BSIT student at Caraga State Campus - Cabadbaran Campus. I am
+              learning how computers, programming, and the web work. I enjoy making simple designs
+              that are clear and easy to use, and I am excited to grow my skills step by step.
+              
+            </p>
+            <p>
+              Outside of school, I enjoy gaming, crafting, and cosplay,
+              and I love learning new tools that make web projects better.
+            </p>
+          </div>
+
+          <div class="personal-details card reveal">
+            <h3>Personal Information</h3>
+            <dl class="details-list">
+              <div class="detail-item">
+                <dt>Full Name</dt>
+                <dd>Aliyah Nicole Encinada</dd>
+              </div>
+              <div class="detail-item">
+                <dt>Email</dt>
+                <dd><a href="mailto:encinadaaliyahnicole@gmail.com">encinadaaliyahnicole@gmail.com</a></dd>
+              </div>
+              <div class="detail-item">
+                <dt>Phone</dt>
+                <dd><a href="tel:+639262344565">+63 926-234-4565</a></dd>
+              </div>
+              <div class="detail-item">
+                <dt>Residence</dt>
+                <dd>Brgy. La Union, Cabadbaran City</dd>
+              </div>
+              <div class="detail-item">
+                <dt>Availability</dt>
+                <dd>Internships and group projects</dd>
+              </div>
+              <div class="detail-item">
+                <dt>Interests</dt>
+                <dd>Gaming, Crafting, &amp; Cosplay</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section" aria-labelledby="skills-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Capabilities</p>
+          <h2 id="skills-heading" class="section-title">Skills &amp; Technologies</h2>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter skills by category">
+          <button type="button" class="filter-btn active" data-skill-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-skill-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+          <button type="button" class="filter-btn" data-skill-filter="backend" role="tab" aria-selected="false">Backend</button>
+          <button type="button" class="filter-btn" data-skill-filter="tools" role="tab" aria-selected="false">Design &amp; Tools</button>
+        </div>
+
+        <div class="skills-grid" id="skills-grid">
+          <article class="skill-card card reveal" data-category="frontend">
+            <div class="skill-top">
+              <h3>HTML Fundamentals</h3>
+              <span class="skill-level">70%</span>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" style="--level: 70%"></div>
+            </div>
+            <p class="skill-note">Headings, lists, forms, and simple page structure.</p>
+          </article>
+
+          <article class="skill-card card reveal" data-category="frontend">
+            <div class="skill-top">
+              <h3>CSS Fundamentals</h3>
+              <span class="skill-level">60%</span>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" style="--level: 60%"></div>
+            </div>
+            <p class="skill-note">Colors, spacing, and simple flexbox layouts.</p>
+          </article>
+
+          <article class="skill-card card reveal" data-category="frontend">
+            <div class="skill-top">
+              <h3>JavaScript Fundamentals</h3>
+              <span class="skill-level">50%</span>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" style="--level: 50%"></div>
+            </div>
+            <p class="skill-note">Variables, functions, and simple button actions.</p>
+          </article>
+
+          <article class="skill-card card reveal" data-category="backend">
+            <div class="skill-top">
+              <h3>Programming Fundamentals</h3>
+              <span class="skill-level">40%</span>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" style="--level: 40%"></div>
+            </div>
+            <p class="skill-note">Logic, loops, and solving problems step by step.</p>
+          </article>
+
+          <article class="skill-card card reveal" data-category="backend">
+            <div class="skill-top">
+              <h3>C++ Fundamentals</h3>
+              <span class="skill-level">30%</span>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" style="--level: 30%"></div>
+            </div>
+            <p class="skill-note">Variables, loops, and simple programs. Still learning.</p>
+          </article>
+
+          <article class="skill-card card reveal" data-category="tools">
+            <div class="skill-top">
+              <h3>Python Fundamentals</h3>
+              <span class="skill-level">45%</span>
+            </div>
+            <div class="progress-track" aria-hidden="true">
+              <div class="progress-fill" style="--level: 45%"></div>
+            </div>
+            <p class="skill-note">Simple scripts, lists, and functions. Learning step by step.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Education Section -->
+    <section id="experience" class="section section-alt" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Journey</p>
+          <h2 id="experience-heading" class="section-title">Experience &amp; Education</h2>
+        </div>
+
+        <div class="timeline-columns">
+          <div class="timeline-column reveal">
+            <h3 class="column-title">Experience</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-date">Now</span>
+                <h4 class="timeline-role">No work experience yet</h4>
+                <p class="timeline-org">Looking for my first internship or part-time role</p>
+                <p class="timeline-desc">
+                  I am a beginner, learning the basics and practicing with small school projects.
+                  Every week I learn a little more about programming and the web.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <span class="timeline-date">Next Goal</span>
+                <h4 class="timeline-role">Web Development Basics</h4>
+                <p class="timeline-org">Practice at home</p>
+                <p class="timeline-desc">
+                  Make simple web pages using HTML, CSS, and JavaScript.
+                  Build a little more each week.
+                </p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="timeline-column reveal">
+            <h3 class="column-title">Education</h3>
+            <ol class="timeline">
+              <li class="timeline-item">
+                <span class="timeline-date">2026 — Present</span>
+                <h4 class="timeline-role">B.S. in Information Technology</h4>
+                <p class="timeline-org">Caraga State Campus - Cabadbaran Campus</p>
+                <p class="timeline-desc">
+                  First year of my B.S. in Information Technology at this campus.
+                </p>
+              </li>
+
+              <li class="timeline-item">
+                <span class="timeline-date">2024 - 2026</span>
+                <h4 class="timeline-role">Senior High School</h4>
+                <p class="timeline-org">Magallanes National Highschool</p>
+                <p class="timeline-desc">
+                  My senior high school years.
+                </p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section" aria-labelledby="projects-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Selected Work</p>
+          <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Filter projects by type">
+          <button type="button" class="filter-btn active" data-project-filter="all" role="tab" aria-selected="true">All</button>
+          <button type="button" class="filter-btn" data-project-filter="frontend" role="tab" aria-selected="false">Frontend</button>
+          <button type="button" class="filter-btn" data-project-filter="backend" role="tab" aria-selected="false">Backend</button>
+          <button type="button" class="filter-btn" data-project-filter="tools" role="tab" aria-selected="false">Design &amp; Tools</button>
+        </div>
+
+        <div class="projects-grid" id="projects-grid">
+          <article class="project-card card reveal" data-project-category="frontend">
+            <div class="project-thumb thumb-one" aria-hidden="true">
+              <span>01</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">HTML</span>
+                <span class="tag">CSS</span>
+              </div>
+              <h3>Personal Portfolio Page</h3>
+              <p>
+                My own portfolio page built with HTML and CSS. It practices page structure,
+                colors, and simple layouts.
+              </p>
+              <div class="project-links">
+                <button
+                  type="button"
+                  class="text-link project-detail-btn"
+                  data-project-title="Personal Portfolio Page"
+                  data-project-year="2026"
+                  data-project-role="Student Developer"
+                  data-project-summary="My own portfolio page. I practiced HTML structure, CSS colors and spacing, and a little JavaScript for buttons."
+                  data-project-stack="HTML, CSS, JavaScript"
+                >
+                  View Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card card reveal" data-project-category="tools">
+            <div class="project-thumb thumb-two" aria-hidden="true">
+              <span>02</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">Python</span>
+                <span class="tag">Logic</span>
+              </div>
+              <h3>Python Practice Program</h3>
+              <p>
+                A small Python script with lists and functions, made for a class exercise.
+                It practices step-by-step problem solving.
+              </p>
+              <div class="project-links">
+                <button
+                  type="button"
+                  class="text-link project-detail-btn"
+                  data-project-title="Python Practice Program"
+                  data-project-year="2025"
+                  data-project-role="Student Programmer"
+                  data-project-summary="A small Python script with lists and functions, made for a class exercise. It helped me practice logic and solving problems step by step."
+                  data-project-stack="Python"
+                >
+                  View Details →
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <article class="project-card card reveal" data-project-category="backend">
+            <div class="project-thumb thumb-three" aria-hidden="true">
+              <span>03</span>
+            </div>
+            <div class="project-body">
+              <div class="project-tags">
+                <span class="tag">C++</span>
+                <span class="tag">Loops</span>
+              </div>
+              <h3>C++ Practice Program</h3>
+              <p>
+                A simple C++ program with variables and loops, made while learning the basics.
+                It is still a work in progress.
+              </p>
+              <div class="project-links">
+                <button
+                  type="button"
+                  class="text-link project-detail-btn"
+                  data-project-title="C++ Practice Program"
+                  data-project-year="2025"
+                  data-project-role="Student Programmer"
+                  data-project-summary="A simple C++ program with variables and loops. I practiced the basics of writing and running code, and I am still learning."
+                  data-project-stack="C++"
+                >
+                  View Details →
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section section-alt" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="section-eyebrow">Get In Touch</p>
+          <h2 id="contact-heading" class="section-title">Contact Information</h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info card reveal">
+            <h3>Let's connect</h3>
+            <p>
+              Whether you'd like to discuss a project, role, or collaboration, feel free to reach
+              out directly or send a message using the form.
+            </p>
+
+            <div class="contact-methods">
+              <div class="contact-method">
+                <span class="method-label">Email</span>
+                <div class="method-value-row">
+                  <a href="mailto:encinadaaliyahnicole@gmail.com" id="email-value">encinadaaliyahnicole@gmail.com</a>
+                  <button type="button" class="copy-btn" id="copy-email-btn" data-copy="encinadaaliyahnicole@gmail.com">
+                    Copy
+                  </button>
+                </div>
+              </div>
+
+              <div class="contact-method">
+                <span class="method-label">Phone</span>
+                <a href="tel:+639262344565">+63 926-234-4565</a>
+              </div>
+
+              <div class="contact-method">
+                <span class="method-label">Location</span>
+                <span>Brgy. La Union, Cabadbaran City</span>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form card reveal" id="contact-form" novalidate>
+            <h3>Send a Message</h3>
+
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+              <span class="field-error" id="name-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+              <span class="field-error" id="email-error" aria-live="polite"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Tell me about your project or inquiry..." required></textarea>
+              <span class="field-error" id="message-error" aria-live="polite"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year"></span> Aliyah Nicole Encinada. All rights reserved.</p>
+      <a href="#top" class="back-to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Project Details Modal -->
+  <dialog class="project-modal" id="project-modal" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <div>
+          <p class="modal-meta" id="modal-meta"></p>
+          <h3 id="modal-title"></h3>
+        </div>
+        <button type="button" class="icon-btn modal-close" id="modal-close" aria-label="Close modal">
+          ✕
+        </button>
+      </div>
+      <p class="modal-summary" id="modal-summary"></p>
+      <p class="modal-stack"><strong>Tech Stack:</strong> <span id="modal-stack"></span></p>
+      <div class="modal-actions">
+        <button type="button" class="btn btn-primary" id="modal-done">Close</button>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
 </body>
 </html>
